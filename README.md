@@ -14,6 +14,8 @@ You can install using ``pip`` (you do not need to clone this repository) by usin
 
 The installed command and import package are also `speechscribe`.
 
+(If you never used a global managed pip, then I suggest ``pipx install speechscribe``, which installs this in a isolated environemnt but exposes this to your command path so that calling the program does everything automatically!)
+
 ## Install locally while testing
 
 From this directory:
